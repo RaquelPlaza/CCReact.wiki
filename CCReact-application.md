@@ -17,7 +17,7 @@ The CC React project is a single page example of a listing layout. The purpose o
 The application uses the production build of React, which is minified for performance. At it stands at the moment the data (opportunities) are stored in an Object but the final solution would use an AJAX request to fetch data from an API.
 
 ## 2. - How can the front-end be tested?
-The front-end should include unit tests for each component, in this case, React favours Jest as testing tool, tests will be part of the application and ideally be implemented before development, following a TDD methodology.
+The front-end should include unit tests for each component, in this case, React favours Jest as testing tool, tests will be part of the application and ideally be implemented before development, following a TDD methodology. End to end test could also be implemented and some visual and manual test should be carried out. Front end test includes testing in different devices and browsers, screen resolutions and systems (PC, Mac...).
 
 ## 3. - How can we make sure the page is accessible?
 HTML properties for accessibility should be implemented such as alt tags and titles, scalable units would be preferred such as em and rem although there are different trends in this sense. The W3C has an accessibility guideline widely approved that can serve as a checklist to implement all those practises.
